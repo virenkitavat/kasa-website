@@ -23,13 +23,20 @@ Everything you are likely to edit is in `src/data/`:
 | `events.ts` | Areas of the space, event types, brand collaborations, booking steps, FAQs |
 | `proof.ts` | Client logos on the "Join our community" wall, testimonials and past events |
 
-## Add your photos, video and logo
+## Photos, video and logo
 
-Each grey or coloured box on the site names the photo it is waiting for and the size to supply.
-Put image files in `public/images/` and replace the matching `<Placeholder ... />` in the page
-with `<img src="/images/your-file.jpg" alt="Describe the photo" />`.
+Photos live in `public/images/site/` as web-sized WebP files (an 800px and a 1600px version of
+each), listed in `src/data/photos.json`. `src/data/photos.ts` gives each one its description
+for screen readers and, where needed, which part to keep when it's cropped to a shape.
 
-The logo is the text "kasa café" in `src/layouts/Base.astro` (search for `LOGO`).
+Every image slot on the site names its photo with `photo="..."`. If a photo isn't listed in
+`photos.ts`, the slot shows a labelled placeholder instead, so a missing photo never breaks a page.
+
+To add or replace a photo: make the 800 and 1600 versions (any longest-side size works),
+put them in `public/images/site/`, add them to `photos.json`, and add a line to `photos.ts`.
+Or send the photo and ask.
+
+The checklist of photos still needed is `IMAGES-NEEDED.md`.
 
 ## Client logos
 

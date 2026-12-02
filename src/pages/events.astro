@@ -22,7 +22,7 @@ const showPast = pastEvents.ready || showPlaceholders;
       <ul class="ev-grid" data-grid>
         {formats.map((f) => (
           <li class="card" data-cat={f.category}>
-            <Placeholder label={f.name} size="1200 × 1200" ratio="1 / 1" tone="cream" />
+            <Placeholder label={f.name} photo={`event-${f.id}`} sizes="(min-width: 80rem) 18vw, (min-width: 48rem) 30vw, 45vw" size="1200 × 1200" ratio="1 / 1" tone="cream" />
             <div class:list={['card__bar', `card__bar--${cat(f.category).tone}`]}>{f.name}</div>
             <div class="card__body">
               <p>{f.text}</p>
@@ -68,9 +68,9 @@ const showPast = pastEvents.ready || showPlaceholders;
         <p style="margin-top:1.5rem"><a class="btn btn--ink" href="/contact?type=collaboration">Plan a collaboration</a></p>
       </div>
       <div class="collab__media">
-        <Placeholder label="Branded cup sticker" size="1200 × 1500" shape="arch" tone="paper" ratio="4 / 5" />
+        <Placeholder label="Branded cup sticker" photo="collab-cup-sticker" sizes="(min-width: 64rem) 20vw, 45vw" size="1200 × 1500" shape="arch" tone="paper" ratio="4 / 5" />
         <Placeholder label="Mirror peel-off" size="1200 × 1200" shape="circle" tone="terracotta" ratio="1 / 1" />
-        <Placeholder label="Standee at the entrance" size="1600 × 1200" tone="sage" ratio="4 / 3" />
+        <Placeholder label="Standee at the entrance" photo="collab-standee" sizes="(min-width: 64rem) 40vw, 90vw" size="1600 × 1200" tone="sage" ratio="4 / 3" />
       </div>
     </div>
   </section>

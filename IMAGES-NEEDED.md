@@ -1,5 +1,25 @@
 # Images needed for the Kasa website
 
+**Update, 2 December 2026:** the photos and video from the "Website Photos" Google Drive folder
+are now on the site. Still needed:
+
+| # | Image | Why it's still open |
+|---|---|---|
+| 12 | Celebrations | The Drive file `event-celebrations.jpg` is the run club group photo (the same file as `event-run-club.jpg` and `collage-2.jpg`), so it wasn't used. A placeholder stays until a celebrations photo arrives. |
+| 28 | Mirror peel-off sticker | Not in the Drive folder. |
+| 33–36 | Team members | Not in the Drive folder. |
+
+Worth a look when you have time: `collage-1.jpg` is itself a collage of six photos, so it
+gets cropped inside its arch; and `collage-5.jpg` is almost the same shot as
+`event-supper-club.jpg`. Both are on the site; swapping either for a different photo would
+make the collage stronger.
+
+The site uses web-sized copies in `public/images/site/`, made from the Drive originals
+(resized, converted to WebP, location and camera data removed). The 92MB video became a
+2.6MB, 720p, silent loop.
+
+---
+
 Every grey or coloured box on the site is waiting for one of these. Sizes are the minimum
 to supply; bigger is fine. JPG or PNG is fine for photos; I convert and resize them for the web.
 Name each file as suggested below (or send them labelled) and I'll put them in place.

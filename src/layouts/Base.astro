@@ -36,7 +36,12 @@ const schema = {
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/images/site/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/images/site/apple-touch-icon.png" />
+    <meta property="og:image" content={new URL('/images/site/share.jpg', Astro.site)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#f2eeea" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
@@ -50,8 +55,7 @@ const schema = {
 
     <header class="header" data-header>
       <div class="wrap header__in">
-        <!-- LOGO: replace this text with your logo file when you have it. -->
-        <a class="logo" href="/" aria-label="Kasa Café, home">kasa</a>
+        <a class="logo" href="/"><img src="/images/site/logo-header.png" width="435" height="102" alt="Kasa Café, home" /></a>
         <nav class="nav" aria-label="Main">
           {nav.slice(1).map((n) => <a href={n.href} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>)}
         </nav>
@@ -109,7 +113,7 @@ const schema = {
             </ul>
           </div>
         </div>
-        <p class="footer__mark" aria-hidden="true">kasa</p>
+        <p class="footer__mark"><img src="/images/site/logo-footer.png" width="435" height="102" alt="" loading="lazy" /></p>
         <div class="footer__base">
           <span>© {new Date().getFullYear()} Kasa Café</span>
           <a href="/privacy">Privacy</a>

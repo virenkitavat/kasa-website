@@ -8,6 +8,7 @@ import { zones, formats, categories, bookingSteps } from '../data/events';
 import { hourly, semiPrivate, fullyPrivate } from '../data/pricing';
 import { testimonials, showPlaceholders } from '../data/proof';
 import JoinCommunity from '../components/JoinCommunity.astro';
+import { photo } from '../data/photos';
 import Newsletter from '../components/Newsletter.astro';
 
 const catName = (id: string) => categories.find((c) => c.id === id)?.name ?? '';
@@ -21,6 +22,12 @@ const zoneLooks = [
   { shape: 'circle', tone: 'mist' },
 ] as const;
 const marquee = formats.map((f) => f.name);
+// Open on the first event type that has a real photo, so the preview never starts empty.
+const firstFormat = Math.max(0, formats.findIndex((f) => photo(`event-${f.id}`)));
+const zonePhoto: Record<string, string> = {
+  'dining-table': 'space-dining-table', roundtables: 'space-round-tables', 'sofa-area': 'space-sofa-area',
+  'coffee-bar': 'space-coffee-bar', counter: 'space-counter', outdoor: 'space-outdoor',
+};
 const showQuotes = testimonials.ready || showPlaceholders;
 const pricingData = {
   tiers: hourly.tiers.map((t) => t.price),
@@ -49,7 +56,12 @@ const pricingData = {
         </div>
       </div>
       <div class="hero__media" data-hero-media>
-        <Placeholder label="Hero film or photo of an event in full swing" size="Portrait, 1600 × 2200. Video: 10–20s, muted loop" kind="Video" shape="arch" tone="terracotta" ratio="8 / 11" />
+        <div class="ph ph--photo ph--arch ph--terracotta hero__video" style="aspect-ratio:8 / 11;--arch:36.36%">
+          <video muted loop playsinline autoplay preload="metadata" poster="/images/site/hero-poster-800.webp" aria-label="Guests and baristas at an event in the café" data-hero-video>
+            <source src="/images/site/hero-720.mp4" type="video/mp4" />
+          </video>
+          <button class="video-toggle" type="button" aria-pressed="false" data-video-toggle><span class="sr" data-video-label>Pause video</span><i aria-hidden="true"></i></button>
+        </div>
       </div>
       <dl class="hero__facts">
         <div><dt>Where</dt><dd>{site.address.street}, {site.address.area}</dd></div>
@@ -81,7 +93,7 @@ const pricingData = {
       <ul class="tour__track" data-tour-track>
         {zones.map((z, i) => (
           <li class="zone">
-            <Placeholder label={z.name} size="1200 × 1500" shape={zoneLooks[i].shape} tone={zoneLooks[i].tone} ratio={zoneLooks[i].shape === 'circle' ? '1 / 1' : '4 / 5'} />
+            <Placeholder label={z.name} photo={zonePhoto[z.id]} sizes="(min-width: 64rem) 30vw, 78vw" size="1200 × 1500" shape={zoneLooks[i].shape} tone={zoneLooks[i].tone} ratio={zoneLooks[i].shape === 'circle' ? '1 / 1' : '4 / 5'} />
             <h3 class="t-md">{z.name}</h3>
             <p>{z.text}</p>
           </li>
@@ -102,7 +114,7 @@ const pricingData = {
         <ul class="formats__list">
           {formats.map((f, i) => (
             <li>
-              <button class="format__btn" type="button" data-format={f.id} aria-controls={`fmt-${f.id}`} aria-pressed={i === 0 ? 'true' : 'false'}>
+              <button class="format__btn" type="button" data-format={f.id} aria-controls={`fmt-${f.id}`} aria-pressed={i === firstFormat ? 'true' : 'false'}>
                 <span class="format__name">{f.name}</span>
               </button>
             </li>
@@ -110,9 +122,9 @@ const pricingData = {
         </ul>
         <div class="formats__preview">
           {formats.map((f, i) => (
-            <div class="format__detail" id={`fmt-${f.id}`} hidden={i !== 0}>
+            <div class="format__detail" id={`fmt-${f.id}`} hidden={i !== firstFormat}>
               <div class="card">
-                <Placeholder label={f.name} size="1600 × 1000" ratio="16 / 10" tone="paper" />
+                <Placeholder label={f.name} photo={`event-${f.id}`} sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 15rem, 9.5rem" size="1600 × 1000" ratio="16 / 10" tone="paper" />
                 <div class:list={['card__bar', `card__bar--${catTone(f.category)}`]}>{catName(f.category)}</div>
               </div>
               <div class="format__text">
@@ -203,11 +215,11 @@ const pricingData = {
         <p class="lede">A studio on Saturday morning, a dinner party that night, a start line on Sunday.</p>
       </div>
       <div class="mosaic">
-        <Placeholder label="Sip and paint in progress" size="1200 × 1500" shape="arch" tone="cream" ratio="4 / 5" />
-        <Placeholder label="Run club outside the café" size="1600 × 1200" tone="sage" ratio="4 / 3" />
-        <Placeholder label="A celebration at the dining table" size="1200 × 1200" shape="circle" tone="terracotta" ratio="1 / 1" />
-        <Placeholder label="DJ night" size="1600 × 1200" tone="mist" ratio="4 / 3" />
-        <Placeholder label="Supper club plates" size="1200 × 1500" shape="arch" tone="brown" ratio="4 / 5" />
+        <Placeholder label="Sip and paint in progress" photo="collage-1" sizes="(min-width: 64rem) 18vw, 45vw" size="1200 × 1500" shape="arch" tone="cream" ratio="4 / 5" />
+        <Placeholder label="Run club outside the café" photo="collage-2" sizes="(min-width: 64rem) 24vw, 45vw" size="1600 × 1200" tone="sage" ratio="4 / 3" />
+        <Placeholder label="A celebration at the dining table" photo="collage-3" sizes="(min-width: 64rem) 18vw, 60vw" size="1200 × 1200" shape="circle" tone="terracotta" ratio="1 / 1" />
+        <Placeholder label="DJ night" photo="collage-4" sizes="(min-width: 64rem) 24vw, 60vw" size="1600 × 1200" tone="mist" ratio="4 / 3" />
+        <Placeholder label="Supper club plates" photo="collage-5" sizes="(min-width: 64rem) 18vw, 45vw" size="1200 × 1500" shape="arch" tone="brown" ratio="4 / 5" />
       </div>
 
       {showQuotes && (
@@ -285,6 +297,10 @@ const pricingData = {
   @keyframes hero-rise { from { transform: translateY(105%); } }
   @keyframes hero-arch { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
   @keyframes hero-fade { from { opacity: 0; } }
+  .video-toggle { position: absolute; right: 1rem; bottom: 1rem; z-index: 2; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgba(10, 32, 6, 0.55); color: #f2eeea; cursor: pointer; display: grid; place-items: center; backdrop-filter: blur(6px); }
+  .video-toggle i { width: 0.8rem; height: 0.9rem; border-inline: 3px solid currentColor; }
+  .video-toggle[aria-pressed='true'] i { width: 0; height: 0; border: 0; border-left: 0.75rem solid currentColor; border-block: 0.45rem solid transparent; margin-left: 0.2rem; }
+  .video-toggle:focus-visible { outline: 3px solid #f2eeea; outline-offset: 2px; }
 
   /* ----- Marquee of event names ----- */
   .marquee { overflow: hidden; background: var(--terracotta); padding-block: clamp(1rem, 2vw, 1.75rem); }
@@ -421,6 +437,18 @@ const pricingData = {
   gsap.registerPlugin(ScrollTrigger);
   const mm = gsap.matchMedia();
 
+  // Opening video: stays still for people who prefer reduced motion, and can be paused.
+  const vid = document.querySelector<HTMLVideoElement>('[data-hero-video]');
+  const vbtn = document.querySelector<HTMLButtonElement>('[data-video-toggle]');
+  const setPlaying = (on: boolean) => {
+    if (!vid || !vbtn) return;
+    if (on) vid.play().catch(() => {}); else vid.pause();
+    vbtn.setAttribute('aria-pressed', String(!on));
+    vbtn.querySelector('[data-video-label]')!.textContent = on ? 'Pause video' : 'Play video';
+  };
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { vid?.removeAttribute('autoplay'); setPlaying(false); }
+  vbtn?.addEventListener('click', () => setPlaying(!!vid?.paused));
+
   // The hero arch drifts and grows a little as you scroll away from it.
   mm.add('(prefers-reduced-motion: no-preference)', () => {
     gsap.to('[data-hero-media]', {
@@ -458,6 +486,15 @@ const pricingData = {
       const panel = document.getElementById(b.getAttribute('aria-controls')!);
       if (panel) panel.hidden = !on;
     });
+  }
+  // Hidden previews load lazily; once someone heads for the list, fetch the rest so switching is instant.
+  const warm = () => document.querySelectorAll<HTMLImageElement>('.formats__preview img[loading="lazy"]').forEach((i) => (i.loading = 'eager'));
+  document.querySelector('[data-formats]')?.addEventListener('pointerenter', warm, { once: true });
+  document.querySelector('[data-formats]')?.addEventListener('focusin', warm, { once: true });
+  document.querySelector('[data-formats]')?.addEventListener('touchstart', warm, { once: true, passive: true });
+  if ('IntersectionObserver' in window) {
+    const fo = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { warm(); fo.disconnect(); } }, { rootMargin: '200px' });
+    const sec = document.querySelector('[data-formats]'); if (sec) fo.observe(sec);
   }
   fmtBtns.forEach((btn) => {
     btn.addEventListener('click', () => activate(btn));

@@ -1,0 +1,452 @@
+{
+ "about-cafe-front": {
+  "w": 2304,
+  "h": 1536,
+  "sizes": [
+   {
+    "file": "about-cafe-front-800.webp",
+    "w": 800,
+    "h": 533,
+    "kb": 42
+   },
+   {
+    "file": "about-cafe-front-1600.webp",
+    "w": 1600,
+    "h": 1067,
+    "kb": 126
+   }
+  ]
+ },
+ "collab-cup-sticker": {
+  "w": 1536,
+  "h": 2304,
+  "sizes": [
+   {
+    "file": "collab-cup-sticker-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 16
+   },
+   {
+    "file": "collab-cup-sticker-1600.webp",
+    "w": 1067,
+    "h": 1600,
+    "kb": 43
+   }
+  ]
+ },
+ "collab-standee": {
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   {
+    "file": "collab-standee-800.webp",
+    "w": 600,
+    "h": 800,
+    "kb": 64
+   },
+   {
+    "file": "collab-standee-1600.webp",
+    "w": 1200,
+    "h": 1600,
+    "kb": 198
+   }
+  ]
+ },
+ "collage-1": {
+  "w": 1159,
+  "h": 1358,
+  "sizes": [
+   {
+    "file": "collage-1-800.webp",
+    "w": 683,
+    "h": 800,
+    "kb": 118
+   }
+  ]
+ },
+ "collage-2": {
+  "w": 2048,
+  "h": 1536,
+  "sizes": [
+   {
+    "file": "collage-2-800.webp",
+    "w": 800,
+    "h": 600,
+    "kb": 92
+   },
+   {
+    "file": "collage-2-1600.webp",
+    "w": 1600,
+    "h": 1200,
+    "kb": 279
+   }
+  ]
+ },
+ "collage-3": {
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   {
+    "file": "collage-3-800.webp",
+    "w": 600,
+    "h": 800,
+    "kb": 61
+   },
+   {
+    "file": "collage-3-1600.webp",
+    "w": 1200,
+    "h": 1600,
+    "kb": 183
+   }
+  ]
+ },
+ "collage-4": {
+  "w": 4160,
+  "h": 5200,
+  "sizes": [
+   {
+    "file": "collage-4-800.webp",
+    "w": 640,
+    "h": 800,
+    "kb": 35
+   },
+   {
+    "file": "collage-4-1600.webp",
+    "w": 1280,
+    "h": 1600,
+    "kb": 99
+   }
+  ]
+ },
+ "collage-5": {
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   {
+    "file": "collage-5-800.webp",
+    "w": 600,
+    "h": 800,
+    "kb": 64
+   },
+   {
+    "file": "collage-5-1600.webp",
+    "w": 1200,
+    "h": 1600,
+    "kb": 185
+   }
+  ]
+ },
+ "event-charm-bracelets": {
+  "w": 750,
+  "h": 1125,
+  "sizes": [
+   {
+    "file": "event-charm-bracelets-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 36
+   }
+  ]
+ },
+ "event-dj-music": {
+  "w": 4160,
+  "h": 5200,
+  "sizes": [
+   {
+    "file": "event-dj-music-800.webp",
+    "w": 640,
+    "h": 800,
+    "kb": 54
+   },
+   {
+    "file": "event-dj-music-1600.webp",
+    "w": 1280,
+    "h": 1600,
+    "kb": 163
+   }
+  ]
+ },
+ "event-games-night": {
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   {
+    "file": "event-games-night-800.webp",
+    "w": 600,
+    "h": 800,
+    "kb": 65
+   },
+   {
+    "file": "event-games-night-1600.webp",
+    "w": 1200,
+    "h": 1600,
+    "kb": 171
+   }
+  ]
+ },
+ "event-launches-meetings": {
+  "w": 8192,
+  "h": 5464,
+  "sizes": [
+   {
+    "file": "event-launches-meetings-800.webp",
+    "w": 800,
+    "h": 534,
+    "kb": 62
+   },
+   {
+    "file": "event-launches-meetings-1600.webp",
+    "w": 1600,
+    "h": 1067,
+    "kb": 155
+   }
+  ]
+ },
+ "event-networking": {
+  "w": 8192,
+  "h": 5464,
+  "sizes": [
+   {
+    "file": "event-networking-800.webp",
+    "w": 800,
+    "h": 534,
+    "kb": 57
+   },
+   {
+    "file": "event-networking-1600.webp",
+    "w": 1600,
+    "h": 1067,
+    "kb": 145
+   }
+  ]
+ },
+ "event-pop-up-shopping": {
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   {
+    "file": "event-pop-up-shopping-800.webp",
+    "w": 600,
+    "h": 800,
+    "kb": 56
+   },
+   {
+    "file": "event-pop-up-shopping-1600.webp",
+    "w": 1200,
+    "h": 1600,
+    "kb": 138
+   }
+  ]
+ },
+ "event-run-club": {
+  "w": 2048,
+  "h": 1536,
+  "sizes": [
+   {
+    "file": "event-run-club-800.webp",
+    "w": 800,
+    "h": 600,
+    "kb": 92
+   },
+   {
+    "file": "event-run-club-1600.webp",
+    "w": 1600,
+    "h": 1200,
+    "kb": 279
+   }
+  ]
+ },
+ "event-sip-and-paint": {
+  "w": 1536,
+  "h": 2050,
+  "sizes": [
+   {
+    "file": "event-sip-and-paint-800.webp",
+    "w": 599,
+    "h": 800,
+    "kb": 43
+   },
+   {
+    "file": "event-sip-and-paint-1600.webp",
+    "w": 1199,
+    "h": 1600,
+    "kb": 110
+   }
+  ]
+ },
+ "event-supper-club": {
+  "w": 1086,
+  "h": 1448,
+  "sizes": [
+   {
+    "file": "event-supper-club-800.webp",
+    "w": 600,
+    "h": 800,
+    "kb": 70
+   }
+  ]
+ },
+ "menu-coffee": {
+  "w": 4000,
+  "h": 6000,
+  "sizes": [
+   {
+    "file": "menu-coffee-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 15
+   },
+   {
+    "file": "menu-coffee-1600.webp",
+    "w": 1067,
+    "h": 1600,
+    "kb": 36
+   }
+  ]
+ },
+ "menu-matcha": {
+  "w": 4000,
+  "h": 6000,
+  "sizes": [
+   {
+    "file": "menu-matcha-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 13
+   },
+   {
+    "file": "menu-matcha-1600.webp",
+    "w": 1067,
+    "h": 1600,
+    "kb": 32
+   }
+  ]
+ },
+ "space-coffee-bar": {
+  "w": 1440,
+  "h": 960,
+  "sizes": [
+   {
+    "file": "space-coffee-bar-800.webp",
+    "w": 800,
+    "h": 533,
+    "kb": 43
+   }
+  ]
+ },
+ "space-counter": {
+  "w": 1536,
+  "h": 2050,
+  "sizes": [
+   {
+    "file": "space-counter-800.webp",
+    "w": 599,
+    "h": 800,
+    "kb": 53
+   },
+   {
+    "file": "space-counter-1600.webp",
+    "w": 1199,
+    "h": 1600,
+    "kb": 128
+   }
+  ]
+ },
+ "space-dining-table": {
+  "w": 1536,
+  "h": 2304,
+  "sizes": [
+   {
+    "file": "space-dining-table-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 43
+   },
+   {
+    "file": "space-dining-table-1600.webp",
+    "w": 1067,
+    "h": 1600,
+    "kb": 124
+   }
+  ]
+ },
+ "space-outdoor": {
+  "w": 1024,
+  "h": 1536,
+  "sizes": [
+   {
+    "file": "space-outdoor-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 65
+   }
+  ]
+ },
+ "space-round-tables": {
+  "w": 1536,
+  "h": 2304,
+  "sizes": [
+   {
+    "file": "space-round-tables-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 58
+   },
+   {
+    "file": "space-round-tables-1600.webp",
+    "w": 1067,
+    "h": 1600,
+    "kb": 156
+   }
+  ]
+ },
+ "space-sofa-area": {
+  "w": 1536,
+  "h": 2304,
+  "sizes": [
+   {
+    "file": "space-sofa-area-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 29
+   },
+   {
+    "file": "space-sofa-area-1600.webp",
+    "w": 1067,
+    "h": 1600,
+    "kb": 92
+   }
+  ]
+ },
+ "hero-poster": {
+  "w": 2160,
+  "h": 3840,
+  "sizes": [
+   {
+    "file": "hero-poster-800.webp",
+    "w": 450,
+    "h": 800,
+    "kb": 22
+   },
+   {
+    "file": "hero-poster-1600.webp",
+    "w": 900,
+    "h": 1600,
+    "kb": 55
+   }
+  ]
+ },
+ "logo-header": {
+  "w": 435,
+  "h": 102
+ },
+ "logo-footer": {
+  "w": 435,
+  "h": 102
+ },
+ "share": {
+  "w": 1200,
+  "h": 630
+ }
+}
