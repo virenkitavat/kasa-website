@@ -71,4 +71,4 @@ Preview deployments show the placeholder testimonials, logos and past events; th
 ## Before going live
 
 - Review the draft privacy page (`src/pages/privacy.astro`).
-- Set the real web address in `astro.config.mjs`.
+- Connect your domain in Vercel (Settings, Domains). Share previews and links pick it up automatically on the next publish.
