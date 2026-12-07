@@ -496,5 +496,16 @@
     "h": 1000
    }
   ]
+ },
+ "team-krishana": {
+  "w": 469,
+  "h": 469,
+  "sizes": [
+   {
+    "file": "team-krishana-469.webp",
+    "w": 469,
+    "h": 469
+   }
+  ]
  }
 }
