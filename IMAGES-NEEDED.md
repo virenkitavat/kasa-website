@@ -7,7 +7,7 @@ are now on the site. Still needed:
 |---|---|---|
 | 12 | Celebrations | The Drive file `event-celebrations.jpg` is the run club group photo (the same file as `event-run-club.jpg` and `collage-2.jpg`), so it wasn't used. A placeholder stays until a celebrations photo arrives. |
 | 28 | Mirror peel-off sticker | Not in the Drive folder. |
-| 33–36 | Team members | Not in the Drive folder. |
+| 33–36 | Team members | Three received 7 Dec (Manoa, Shereen, Rihanna); ready to publish. |
 
 Worth a look when you have time: `collage-1.jpg` is itself a collage of six photos, so it
 gets cropped inside its arch; and `collage-5.jpg` is almost the same shot as

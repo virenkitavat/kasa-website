@@ -4,6 +4,12 @@ import PageHero from '../components/PageHero.astro';
 import Placeholder from '../components/Placeholder.astro';
 import Closing from '../components/Closing.astro';
 import Newsletter from '../components/Newsletter.astro';
+// The team shown on this page. To add someone, add their photo (see README) and a line here.
+const team = [
+  { name: 'Manoa', role: 'Barista', photo: 'team-manoa' },
+  { name: 'Shereen', role: 'Head Barista', photo: 'team-shereen' },
+  { name: 'Rihanna', role: 'Barista', photo: 'team-rihanna' },
+];
 const values = [
   { name: 'Community', text: 'A home for regulars, one-timers, thinkers, dreamers, and creators to meet, learn and build together.' },
   { name: 'Culture', text: 'A space that celebrates food, music, art, diverse talent, different thinking and stories from around the world.' },
@@ -45,13 +51,12 @@ const values = [
         <h2 class="t-xl rise">The people behind the bar</h2>
         <p class="lede">The team who pull your coffee are the same people who’ll help run your event.</p>
       </div>
-      <!-- TEAM: replace the labels with real names and roles when you add photos. -->
       <ul class="team">
-        {['Team member', 'Team member', 'Team member', 'Team member'].map((t, i) => (
+        {team.map((t, i) => (
           <li>
-            <Placeholder label={t} size="1000 × 1000" shape="circle" tone={['cream', 'sage', 'mist', 'terracotta'][i] as any} ratio="1 / 1" />
-            <h3>Name</h3>
-            <p class="muted">Role</p>
+            <Placeholder label={t.name} photo={t.photo} sizes="(min-width: 64rem) 22rem, 45vw" size="1000 × 1000" shape="circle" tone={(['cream', 'sage', 'mist'] as const)[i % 3]} ratio="1 / 1" />
+            <h3>{t.name}</h3>
+            <p class="muted">{t.role}</p>
           </li>
         ))}
       </ul>
@@ -70,6 +75,7 @@ const values = [
   .values li { display: grid; gap: 1rem; padding-top: 1.5rem; border-top: 1.5px solid var(--ink); }
   @media (min-width: 64rem) { .values li { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; gap: 4rem; } }
   .team { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 1.25rem; }
-  @media (min-width: 64rem) { .team { grid-template-columns: repeat(4, 1fr); gap: 2.5rem; } }
+  .team li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 0.625rem); }
+  @media (min-width: 48rem) { .team { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; max-width: 64rem; } .team li:last-child:nth-child(odd) { grid-column: auto; width: auto; justify-self: stretch; } }
   .team h3 { font-size: var(--t-md); margin-top: 1rem; }
 </style>

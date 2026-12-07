@@ -32,6 +32,9 @@ const meta: Record<string, Photo> = {
   'menu-coffee': { alt: 'A barista pouring latte art into a flat white', pos: '50% 45%' },
   'menu-matcha': { alt: 'Matcha being whisked in a ceramic bowl', pos: '50% 50%' },
   'about-cafe-front': { alt: 'Guests outside the Kasa café front on New Cavendish Street', pos: '35% 50%' },
+  'team-manoa': { alt: 'Manoa, barista at Kasa' },
+  'team-shereen': { alt: 'Shereen, head barista at Kasa' },
+  'team-rihanna': { alt: 'Rihanna, barista at Kasa' },
 };
 
 export type Resolved = Photo & { src: string; srcset: string; w: number; h: number };

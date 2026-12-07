@@ -142,3 +142,12 @@ Changes 5 to 9 below were applied together on the owner's go-ahead and published
    dark background (the site's dark green) for them to show.
    Placement: homepage (owner, 23 Nov). Permission to show all eight brands: confirmed by the
    owner, 23 Nov. Ready to apply.
+
+## Pending (noted 7 Dec 2026, not applied)
+
+10. **About page: the team.** Replace the four placeholder slots in "The people behind the
+    bar" with three people, left to right: Manoa (Barista), Shereen (Head Barista),
+    Rihanna (Barista). Rihanna's photo has its grey wall replaced with the café's plant wall
+    to match the others; all three are cropped so faces are a similar size.
+    Prepared on the `team-photos` branch. Apply by merging it into `main` when the owner
+    says go.

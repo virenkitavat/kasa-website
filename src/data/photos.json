@@ -448,5 +448,53 @@
  "share": {
   "w": 1200,
   "h": 630
+ },
+ "team-manoa": {
+  "w": 847,
+  "h": 847,
+  "sizes": [
+   {
+    "file": "team-manoa-500.webp",
+    "w": 500,
+    "h": 500
+   },
+   {
+    "file": "team-manoa-847.webp",
+    "w": 847,
+    "h": 847
+   }
+  ]
+ },
+ "team-shereen": {
+  "w": 521,
+  "h": 521,
+  "sizes": [
+   {
+    "file": "team-shereen-500.webp",
+    "w": 500,
+    "h": 500
+   },
+   {
+    "file": "team-shereen-521.webp",
+    "w": 521,
+    "h": 521
+   }
+  ]
+ },
+ "team-rihanna": {
+  "w": 1125,
+  "h": 1125,
+  "sizes": [
+   {
+    "file": "team-rihanna-500.webp",
+    "w": 500,
+    "h": 500
+   },
+   {
+    "file": "team-rihanna-1000.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  ]
  }
 }
