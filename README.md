@@ -56,12 +56,10 @@ When you have real ones, add them in `src/data/proof.ts` and set `ready: true`.
 
 ## Contact form
 
-Until a form service is set up, pressing Send opens the visitor's own email app with their
-enquiry already written out, addressed to the email in `src/data/site.ts`.
-
-To have enquiries sent straight from the page instead, create a free form at https://formspree.io,
-then paste its address (it looks like `https://formspree.io/f/abcdwxyz`) into `formEndpoint`
-in `src/data/site.ts`.
+Enquiries from the Contact page are sent by Formspree to the inbox you signed up with
+(form address in `formEndpoint` in `src/data/site.ts`). The free plan covers 50 a month;
+you can see every enquiry and change the receiving address at formspree.io.
+If Formspree can't be reached, the page tells the visitor to email events@kasacafelondon.com.
 
 ## Hosting
 

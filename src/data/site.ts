@@ -30,7 +30,7 @@ export const site = {
   // Where the enquiry form sends its messages (a Formspree form URL, for example
   // https://formspree.io/f/abcdwxyz). Leave it empty and the form opens the
   // visitor's email app with their enquiry written out, addressed to `email`.
-  formEndpoint: '',
+  formEndpoint: 'https://formspree.io/f/xzegzarz',
 };
 
 export const nav = [
