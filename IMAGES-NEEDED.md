@@ -5,8 +5,8 @@ are now on the site. Still needed:
 
 | # | Image | Why it's still open |
 |---|---|---|
-| 12 | Celebrations | The Drive file `event-celebrations.jpg` is the run club group photo (the same file as `event-run-club.jpg` and `collage-2.jpg`), so it wasn't used. A placeholder stays until a celebrations photo arrives. |
-| 28 | Mirror peel-off sticker | Not in the Drive folder. |
+| 12 | Celebrations | Received 8 Dec; ready to publish. |
+| 28 | Mirror peel-off sticker | Received 8 Dec; ready to publish. |
 | 33–36 | Team members | Done: Krishana, Manoa, Shereen and Rihanna are live (7 Dec). |
 
 Worth a look when you have time: `collage-1.jpg` is itself a collage of six photos, so it

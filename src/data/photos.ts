@@ -13,7 +13,7 @@ const meta: Record<string, Photo> = {
   'space-coffee-bar': { alt: 'The coffee bar with the espresso machine and cups stacked high', pos: '40% 50%' },
   'space-counter': { alt: 'High stools along a wooden counter beside a tiled floor' },
   'space-outdoor': { alt: 'The Kasa café front with a bistro table outside on New Cavendish Street', pos: '50% 70%' },
-  'event-celebrations': { alt: 'A Bride to Be banner above a heart-covered cake at a hen party', pos: '50% 62%' },
+  'event-celebrations': { alt: 'A Bride to Be banner above a heart-covered cake at a hen party', pos: '50% 74%' },
   'event-sip-and-paint': { alt: 'Guests painting at easels during a sip and paint night' },
   'event-charm-bracelets': { alt: 'A charm bracelet workshop around the dining table' },
   'event-run-club': { alt: 'A large run club group gathered outside Kasa', pos: '50% 60%' },
