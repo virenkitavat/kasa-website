@@ -507,5 +507,41 @@
     "h": 469
    }
   ]
+ },
+ "collab-mirror": {
+  "w": 1000,
+  "h": 1500,
+  "sizes": [
+   {
+    "file": "collab-mirror-800.webp",
+    "w": 533,
+    "h": 800,
+    "kb": 32
+   },
+   {
+    "file": "collab-mirror-1600.webp",
+    "w": 1000,
+    "h": 1500,
+    "kb": 131
+   }
+  ]
+ },
+ "event-celebrations": {
+  "w": 1080,
+  "h": 1350,
+  "sizes": [
+   {
+    "file": "event-celebrations-800.webp",
+    "w": 640,
+    "h": 800,
+    "kb": 113
+   },
+   {
+    "file": "event-celebrations-1600.webp",
+    "w": 1080,
+    "h": 1350,
+    "kb": 242
+   }
+  ]
  }
 }
