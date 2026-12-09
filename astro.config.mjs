@@ -1,11 +1,8 @@
 import { defineConfig } from 'astro/config';
 
 // The site's own address, used for share previews and canonical links.
-// On Vercel this is the production address (your own domain once it's connected);
-// elsewhere it falls back to the Vercel address.
-const host = process.env.VERCEL_PROJECT_PRODUCTION_URL || 'kasa-website-murex.vercel.app';
-
+// kasacafelondon.com redirects to www, so www is the address to use.
 export default defineConfig({
-  site: `https://${host}`,
+  site: 'https://www.kasacafelondon.com',
   server: { host: true },
 });

@@ -63,6 +63,10 @@ If Formspree can't be reached, the page tells the visitor to email events@kasaca
 
 ## Hosting
 
+Live at https://www.kasacafelondon.com (kasacafelondon.com redirects to www). The domain is
+registered with Wix and its settings are managed there: the website address and www point to
+Vercel, while the email (Google Workspace) records are unchanged.
+
 The site is hosted on Vercel. Every push to the `main` branch on GitHub publishes a new version.
 Preview deployments show the placeholder testimonials, logos and past events; the live site hides them.
 
@@ -72,4 +76,3 @@ Preview deployments show the placeholder testimonials, logos and past events; th
 ## Before going live
 
 - Review the draft privacy page (`src/pages/privacy.astro`).
-- Connect your domain in Vercel (Settings, Domains). Share previews and links pick it up automatically on the next publish.
