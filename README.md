@@ -66,6 +66,9 @@ If Formspree can't be reached, the page tells the visitor to email events@kasaca
 The site is hosted on Vercel. Every push to the `main` branch on GitHub publishes a new version.
 Preview deployments show the placeholder testimonials, logos and past events; the live site hides them.
 
+`vercel.json` redirects the old Wix site's page addresses (such as `/book-online` and
+`/menus`) to their new pages, so old links and search results keep working.
+
 ## Before going live
 
 - Review the draft privacy page (`src/pages/privacy.astro`).
