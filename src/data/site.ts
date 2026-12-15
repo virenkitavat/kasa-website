@@ -5,7 +5,7 @@ export const site = {
   name: 'Kasa Café',
   tagline: 'The café you can book',
   description:
-    'Kasa is a specialty café in Fitzrovia that you can hire for events: celebrations, workshops, supper clubs, run clubs, launches and DJ nights. 30 seated, 50 standing.',
+    'Kasa is a speciality café in Fitzrovia that you can hire for events: celebrations, workshops, supper clubs, run clubs, launches and DJ nights. 30 seated, 50 standing.',
   address: {
     street: '150 New Cavendish Street',
     area: 'Fitzrovia',

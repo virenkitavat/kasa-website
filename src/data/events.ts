@@ -27,7 +27,7 @@ export const formats = [
   { id: 'supper-club', name: 'Supper club', category: 'food-music', text: 'Bring your chef or use our kitchen. The pantry at the back handles the plating.' },
   { id: 'dj-music', name: 'DJ and music nights', category: 'food-music', text: 'Decks by the coffee bar and a room that fills quickly. Play your own music.' },
   { id: 'pop-up-shopping', name: 'Pop-up shopping', category: 'brands', text: 'Set out your products, bring your signage and meet customers over coffee.' },
-  { id: 'launches-meetings', name: 'Launches and meetings', category: 'brands', text: 'Product launches, team meetings and offsites, a short walk from Oxford Circus.' },
+  { id: 'launches-meetings', name: 'Launches and meetings', category: 'brands', text: 'Product launches, team meetings and away days, a short walk from Oxford Circus.' },
 ] as const;
 
 export const collaborations = [
